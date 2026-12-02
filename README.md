@@ -45,9 +45,9 @@ To master problem-solving patterns and prepare for product-based company intervi
 
 ## 📈 Progress Tracking
 
-- Total Problems Solved: 253
+- Total Problems Solved: 254
 - Easy: 65
-- Medium: 133  
+- Medium: 134  
 - Hard: 56
 
 ---
